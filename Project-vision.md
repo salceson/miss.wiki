@@ -20,6 +20,15 @@ Represented as a list of lanes (by default 3). Each lane is represented as a lis
 
 A car may ride straight from all lanes. To turn left or right, the car must be on left- or rightmost lane according to turn direction.
 
+Intersection class:
+* RoadSegment horizontalRoadIn
+* RoadSegment horizontalRoadOut
+* Direction horizontalRoadDirection
+* RoadSegment verticalRoadIn
+* RoadSegment verticalRoadOut
+* Direction verticalRoadDirection
+* 3x3 array of fields
+
 ## Area
 
 Each area looks like this:
