@@ -14,6 +14,10 @@ A class that have:
 A segment between either area's boundary and intersection or between two intersections. All roads are one-way only.
 Represented as a list of lanes (by default 3). Each lane is represented as a list of fields. Each of them may be empty of contain a car object. Lanes are ordered from left to right.
 
+RoadSegment class:
+* Direction direction //enum WE,EW,NS,SN
+* List<List<Optional<Vehicle>>> lanes;
+
 ## Intersection
 
 ![Intersection](https://raw.githubusercontent.com/salceson/miss/master/intersection.png)
@@ -27,7 +31,7 @@ Intersection class:
 * RoadSegment verticalRoadIn
 * RoadSegment verticalRoadOut
 * Direction verticalRoadDirection
-* 3x3 array of fields
+* Optional<Vehicle>[][] fields
 
 ## Area
 
