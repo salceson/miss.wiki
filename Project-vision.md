@@ -11,7 +11,7 @@ A class that have:
 
 ## Road
 
-A segment between either area's boundary and intersection or between two intersections.
+A segment between either area's boundary and intersection or between two intersections. All roads are one-way only.
 
 ## Intersection
 
