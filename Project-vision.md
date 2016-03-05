@@ -16,3 +16,5 @@ A segment between either area's boundary and intersection or between two interse
 ## Intersection
 
 ![Intersection](https://raw.githubusercontent.com/salceson/miss/master/intersection.png)
+
+A car may ride straight from all lanes. To turn left or right, the car must be on left- or rightmost lane according to turn direction.
