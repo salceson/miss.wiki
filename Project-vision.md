@@ -15,8 +15,8 @@ A segment between either area's boundary and intersection or between two interse
 Represented as a list of lanes (by default 3). Each lane is represented as a list of fields. Each of them may be empty of contain a car object. Lanes are ordered from left to right.
 
 RoadSegment class:
-* Direction direction //enum WE,EW,NS,SN
-* List[List[Optional[Vehicle]]] lanes;
+* `Direction direction //enum WE,EW,NS,SN`
+* `List[List[Optional[Vehicle]]] lanes`
 
 ## Intersection
 
@@ -25,13 +25,13 @@ RoadSegment class:
 A car may ride straight from all lanes. To turn left or right, the car must be on left- or rightmost lane according to turn direction.
 
 Intersection class:
-* RoadSegment horizontalRoadIn
-* RoadSegment horizontalRoadOut
-* Direction horizontalRoadDirection
-* RoadSegment verticalRoadIn
-* RoadSegment verticalRoadOut
-* Direction verticalRoadDirection
-* Optional<Vehicle>[][] fields
+* `RoadSegment horizontalRoadIn`
+* `RoadSegment horizontalRoadOut`
+* `Direction horizontalRoadDirection`
+* `RoadSegment verticalRoadIn`
+* `RoadSegment verticalRoadOut`
+* `Direction verticalRoadDirection`
+* `Option[Vehicle][][] fields`
 
 ## Area
 
@@ -40,3 +40,7 @@ Each area looks like this:
 ![Area](https://github.com/salceson/miss/blob/master/area.png?raw=true)
 
 An area consists of four intersections and four roads between its borders.
+
+Area class:
+* 12 RoadSegments (names will be decided in future)
+* 4 Intersections (as above)
