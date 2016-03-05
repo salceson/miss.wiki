@@ -12,3 +12,7 @@ A class that have:
 ## Road
 
 A segment between either area's boundary and intersection or between two intersections.
+
+## Intersection
+
+![Intersection](https://raw.githubusercontent.com/salceson/miss/master/intersection.png)
