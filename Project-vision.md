@@ -11,7 +11,7 @@ A class that have:
 
 ## Road
 
-Road consists of road segments divided by intersections. It's always straight across the whole town. Road has a number (or name?).
+Road consists of road segments divided by intersections. It's always straight across the whole town. Road has a number.
 
 ## Road segment
 
