@@ -24,3 +24,5 @@ A car may ride straight from all lanes. To turn left or right, the car must be o
 Each area looks like this:
 
 ![Area](https://github.com/salceson/miss/blob/master/area.png?raw=true)
+
+An area consists of four intersections and four roads between its borders.
