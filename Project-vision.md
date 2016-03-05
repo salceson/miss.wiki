@@ -9,9 +9,10 @@ A class that have:
 * Color
 * ID
 
-## Road
+## Road segment
 
 A segment between either area's boundary and intersection or between two intersections. All roads are one-way only.
+Represented as a list of lanes (by default 3). Each lane is represented as a list of fields. Each of them may be empty of contain a car object. The first lane is left, the last is right.
 
 ## Intersection
 
