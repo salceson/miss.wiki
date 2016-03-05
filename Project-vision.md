@@ -44,3 +44,4 @@ An area consists of four intersections and four roads between its borders.
 Area class:
 * 12 RoadSegments (names will be decided in future)
 * 4 Intersections (as above)
+* 4 ActorRefs (neighbour areas)
