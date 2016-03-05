@@ -18,3 +18,9 @@ A segment between either area's boundary and intersection or between two interse
 ![Intersection](https://raw.githubusercontent.com/salceson/miss/master/intersection.png)
 
 A car may ride straight from all lanes. To turn left or right, the car must be on left- or rightmost lane according to turn direction.
+
+## Area
+
+Each area looks like this:
+
+![Area](https://github.com/salceson/miss/blob/master/area.png?raw=true)
