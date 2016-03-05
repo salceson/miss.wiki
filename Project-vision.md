@@ -35,6 +35,8 @@ Intersection class:
 
 ## Area
 
+In simulation Area is an actor and will be managing moving the cars, sending information about outbound car movements to its neighbours and receiving information about inbound car movements from its neighbours.
+
 Each area looks like this:
 
 ![Area](https://github.com/salceson/miss/blob/master/area.png?raw=true)
