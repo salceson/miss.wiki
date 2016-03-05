@@ -16,7 +16,7 @@ Represented as a list of lanes (by default 3). Each lane is represented as a lis
 
 RoadSegment class:
 * Direction direction //enum WE,EW,NS,SN
-* List<List<Optional<Vehicle>>> lanes;
+* List[List[Optional[Vehicle]]] lanes;
 
 ## Intersection
 
