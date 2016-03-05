@@ -9,6 +9,10 @@ A class that have:
 * Color
 * ID
 
+## Road
+
+Road consists of road segments divided by intersections. It's always straight across the whole town. Road has a number (or name?).
+
 ## Road segment
 
 A segment between either area's boundary and intersection or between two intersections. All roads are one-way only.
@@ -17,6 +21,7 @@ Represented as a list of lanes (by default 3). Each lane is represented as a lis
 RoadSegment class:
 * `Direction direction //enum WE,EW,NS,SN`
 * `List[List[Option[Vehicle]]] lanes`
+* `RoadId roadNumber`
 
 ## Intersection
 
