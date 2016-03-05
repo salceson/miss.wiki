@@ -52,3 +52,7 @@ Area class:
 * 12 RoadSegments (names will be decided in future)
 * 4 Intersections (as above)
 * 4 ActorRefs (neighbour areas)
+
+### Moving the cars
+
+### Communication with neighbouring areas
