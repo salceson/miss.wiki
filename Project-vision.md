@@ -1,4 +1,14 @@
-## Vehicles
+## Project overview
+
+The project is a distributed simulation of city traffic.
+
+City is modelled as a set of *areas* - small parts of the city connected to each other in grid pattern.
+
+Each area is modelled as an actor - it can be easily distributed into a cluster.
+
+One of the main assumptions is that each area is independent and can have different time of simulation.
+
+## Vehicles/cars
 
 A class that have:
 
@@ -66,6 +76,8 @@ Message class:
 * `RoadId roadId`
 * `long turnNumber`
 * `List[Option[Pair[Vehicle,Long]]]` - list of cars per lane that may cross the border between areas in next turn together with distance to the border
+
+---------------
 
 Pytania:
 * node wysyła informację, że w następnym ruchu granicę może przekroczyć jakiś samochód. Ale on może zwolnić i nie przekroczy granicy, czyli znowu trzeba wysłać wiadomość z tym samym samochodem w kolejnej turze. Chyba ostatnią wiadomością dotyczącą konkretnego samochodu, wysłaną przez node będzie informacja, że przekroczył granicę i wylądował np. na drugiej kratce. Ta kratka powinna być wolna, czyli musimy też przesyłać odwrotną informację - pierwsze samochody na każdym pasie u sąsiada.
