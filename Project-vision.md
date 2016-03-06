@@ -2,13 +2,13 @@
 
 A class that have:
 
-* Max velocity
-* Current velocity
-* Acceleration
+* `int maxVelocity`
+* `int currentVelocity`
+* `int acceleration`
 * Can stop immediately (can change in future)
-* Color
-* ID
-* Move move(Situation currentRoadSituation) - returns decision about next move based on current road situation (map, intersections, traffic, etc) and different preferences (the car may decide to change lane depending on current traffic).
+* `Color color` - for visualization
+* `VehicleId id`
+* `Move move(Situation currentRoadSituation)` - returns decision about next move based on current road situation (map, intersections, traffic, etc) and different preferences (the car may decide to change lane depending on current traffic).
 
 ## Road
 
