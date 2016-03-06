@@ -56,3 +56,10 @@ Area class:
 ### Moving the cars
 
 ### Communication with neighbouring areas
+
+After performing each turn of moving the cars, the area actor publishes messages to his neighbours with information about significant traffic on output road segments. It sends messages for as many turns as it's possible to predict at the moment.
+
+Message class:
+* RoadId roadId;
+* long turnNumber;
+* List[Option[Pair[Vehicle,Long]]] - list of cars per lane that may cross the border between areas in next turn together with distance to the border
