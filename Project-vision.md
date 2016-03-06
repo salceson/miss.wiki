@@ -8,7 +8,7 @@ A class that have:
 * Can stop immediately (can change in future)
 * Color
 * ID
-(*) Move move(Situation currentRoadSituation) - returns decision about next move based on current road situation (map, intersections, traffic, etc) and different preferences (the car may decide to change lane depending on current traffic).
+* Move move(Situation currentRoadSituation) - returns decision about next move based on current road situation (map, intersections, traffic, etc) and different preferences (the car may decide to change lane depending on current traffic).
 
 ## Road
 
