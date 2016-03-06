@@ -8,6 +8,7 @@ A class that have:
 * Can stop immediately (can change in future)
 * Color
 * ID
+(*) Move move(Situation currentRoadSituation) - returns decision about next move based on current road situation (map, intersections, traffic, etc) and different preferences (the car may decide to change lane depending on current traffic).
 
 ## Road
 
@@ -55,6 +56,8 @@ Area class:
 
 ### Moving the cars
 
+Do rozważenia możliwość przesuwania samochodów przy brakującej informacji o wejściach. Potrzebna jest max możliwa, globalna prędkość samochodu, co pozwoli określić, ile tur można liczyć przy braku wszystkich informacji (zanim brakujący samochód dojedzie do skrzyżowania). Raczej w wersji rozwojowej - na pewno nie na początku.
+
 ### Communication with neighbouring areas
 
 After performing each turn of moving the cars, the area actor publishes messages to his neighbours with information about significant traffic on output road segments. It sends messages for as many turns as it's possible to predict at the moment.
@@ -63,3 +66,6 @@ Message class:
 * RoadId roadId;
 * long turnNumber;
 * List[Option[Pair[Vehicle,Long]]] - list of cars per lane that may cross the border between areas in next turn together with distance to the border
+
+Pytania:
+* node wysyła informację, że w następnym ruchu granicę może przekroczyć jakiś samochód. Ale on może zwolnić i nie przekroczy granicy, czyli znowu trzeba wysłać wiadomość z tym samym samochodem w kolejnej turze. Chyba ostatnią wiadomością dotyczącą konkretnego samochodu, wysłaną przez node będzie informacja, że przekroczył granicę i wylądował np. na drugiej kratce. Ta kratka powinna być wolna, czyli musimy też przesyłać odwrotną informację - pierwsze samochody na każdym pasie u sąsiada.
