@@ -6,7 +6,9 @@ City is modelled as a set of *areas* - small parts of the city connected to each
 
 Each area is modelled as an actor - it can be easily distributed into a cluster.
 
-One of the main assumptions is that each area is independent and can have different time of simulation.
+One of the main assumptions is that each area is independent and can have different time of simulation (so they can be not synchronized with each other).
+
+Below we present assumptions about the system.
 
 ## Vehicles/cars
 
