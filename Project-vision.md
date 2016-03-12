@@ -68,6 +68,10 @@ Area class:
 
 ### Moving the cars
 
+The car is given a list of possible moves represented by a pair (move_direction, available_cells), where move_direction is an enumeration of GO_STRAIGHT, TURN_LEFT, TURN_LEFT, SWITCH_LANE_LEFT, SWITCH_LANE_RIGHT. The car decides, according to his strategy, which way to choose and how to modify its velocity. The move() method return the chosen move.
+
+Intersections are at the moment modelled simply as points without any road cells. Turn left or right is same as going straight, just the road is changed.
+
 Do rozważenia możliwość przesuwania samochodów przy brakującej informacji o wejściach. Potrzebna jest max możliwa, globalna prędkość samochodu, co pozwoli określić, ile tur można liczyć przy braku wszystkich informacji (zanim brakujący samochód dojedzie do skrzyżowania). Raczej w wersji rozwojowej - na pewno nie na początku.
 
 ### Communication with neighbouring areas
