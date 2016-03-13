@@ -42,6 +42,8 @@ RoadSegment class:
 
 A car may ride straight from all lanes. To turn left or right, the car must be on left- or rightmost lane according to turn direction.
 
+Intersections are at the moment modelled simply as points without any road cells. Turn left or right is same as going straight, just the road is changed. Intersections are equipped with traffic lights. In one turn cars from one direction are allowed to perform a move.
+
 Intersection class:
 * `RoadSegment horizontalRoadIn`
 * `RoadSegment horizontalRoadOut`
@@ -66,11 +68,25 @@ Area class:
 * 4 Intersections (as above)
 * 4 ActorRefs (neighbour areas)
 
-### Moving the cars
+## Model creation ##
 
+
+
+## Traffic simulation ##
+
+### Area level ###
+
+Traffic is simulated separately for each road segment. Simulation for a single segment is allowed only if simulation for its output simulation is already finished ie. the next road element is one of:
+* neighbouring area
+* an intersection with red light on this road direction
+* an intersection with green light followed by a road segment for which the simulation is already done
+
+In each turn, all road segments are added to queue. Then, for each segment in the queue:
+- remove from queue and run simulation if one of conditions is met
+- move to the end of queue in opposite case
+
+### Car level ###
 The car is given a list of possible moves represented by a pair (move_direction, available_cells), where move_direction is an enumeration of GO_STRAIGHT, TURN_LEFT, TURN_LEFT, SWITCH_LANE_LEFT, SWITCH_LANE_RIGHT. The car decides, according to his strategy, which way to choose and how to modify its velocity. The move() method return the chosen move.
-
-Intersections are at the moment modelled simply as points without any road cells. Turn left or right is same as going straight, just the road is changed.
 
 Do rozważenia możliwość przesuwania samochodów przy brakującej informacji o wejściach. Potrzebna jest max możliwa, globalna prędkość samochodu, co pozwoli określić, ile tur można liczyć przy braku wszystkich informacji (zanim brakujący samochód dojedzie do skrzyżowania). Raczej w wersji rozwojowej - na pewno nie na początku.
 
