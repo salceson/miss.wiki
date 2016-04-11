@@ -1,4 +1,4 @@
-# Communications between actors - traffic info
+# Traffic info
 
 After simulating traffic in one time frame actor sends 2 kind of messages:
 
@@ -27,7 +27,7 @@ A case class containing following fields:
 * `laneIdx: Int`
 * `cellIdx: Int`
 
-# Communicating between actors - visualization
+# Visualization
 
 At any moment an actor can receive messages related to visualization. It can be one of two types:
 
