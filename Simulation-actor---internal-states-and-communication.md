@@ -7,5 +7,5 @@
   * `OutgoingTrafficInfo` / `AvailableRoadspaceInfo` (see other [document](https://github.com/salceson/miss/wiki/Communications-between-actors)).
   * `ReadyForComputation` - indicates that actor is ready to compute the next step.
 
-//TODO: Put the diagram state picture//
+_TODO: Put the diagram state picture_
 
