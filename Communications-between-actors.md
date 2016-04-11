@@ -9,20 +9,20 @@ After simulating traffic in one time frame actor sends 2 kind of messages:
 
 A case class containing following fields:
 
-* `roadId: RoadId`,
-* `outgoingTraffic: List[VehicleAndCoordinates]`,
-* `timeframe: Long`.
+* `roadId: RoadId`
+* `outgoingTraffic: List[VehicleAndCoordinates]`
+* `timeframe: Long`
 
 ## `AvailableRoadspaceInfo` message
 
-* `roadId: RoadId`,
-* `availableSpacePerLane: List[Int]`,
-* `timeframe: Long`.
+* `roadId: RoadId`
+* `availableSpacePerLane: List[Int]`
+* `timeframe: Long`
 
 ---
 
 ## `VehicleAndCoordinates` case class
 
-* `vehicle: Vehicle`,
-* `laneIdx: Int`,
-* `cellIdx: Int`.
+* `vehicle: Vehicle`
+* `laneIdx: Int`
+* `cellIdx: Int`
